@@ -3,3 +3,8 @@ Welcome to learning git
 my name is hussin
 I'm instructor of java Script programming languages
 I'm instructor of python programming language
+
+
+Now we are learning git and GitHub
+and we make repository its name usinggit
+ 
